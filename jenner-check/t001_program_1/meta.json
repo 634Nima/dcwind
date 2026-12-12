@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_program_1",
+  "source_file": "Program 1.sas",
+  "source_blob_sha": "89d012860425a82d8749cf26f464cee4256d5795",
+  "source_commit": "ccceea3647ece858e40b5c951847373918606b47",
+  "notes": "Daily wind readings (1980 onward) read from inline datalines, listed with PROC PRINT, then split into day/month/year columns. Script is a byte-identical copy; only options obs=100 is prepended via autoexec."
+}
